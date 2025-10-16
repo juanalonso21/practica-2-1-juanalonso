@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro para un Evento Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Registro para FutureDev Conference</h1>
+    <form id="registro-form">
+        <fieldset>
+            <legend>Información Personal</legend>
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="tel">Teléfono:</label>
+            <input type="tel" id="tel" name="tel" pattern="\+[0-9]{1,}" title="El número de teléfono debe empezar con + seguido de números.">
+
+            <label for="nacimiento">Fecha de nacimiento:</label>
+            <input type="date" id="nacimiento" name="nacimiento">
+
+            <label for="linkedin">Perfil de LinkedIn o portfolio:</label>
+            <input type="url" id="linkedin" name="linkedin">
+        </fieldset>
+
+        <fieldset>
+            <legend>Detalles de la Inscripción</legend>
+            <label for="acompanantes">Número de acompañantes:</label>
+            <input type="number" id="acompanantes" name="acompanantes" min="0" max="5">
+
+            <label for="tipo-entrada">Tipo de Entrada:</label>
+            <input type="radio" id="general" name="tipo-entrada" value="general" checked>
+            <label for="general">General</label>
+            <input type="radio" id="estudiante" name="tipo-entrada" value="estudiante">
+            <label for="estudiante">Estudiante</label>
+            <input type="radio" id="vip" name="tipo-entrada" value="vip">
+            <label for="vip">VIP</label>
+
+            <label for="comprobante">Comprobante de estudiante (imagen o PDF):</label>
+            <input type="file" id="comprobante" name="comprobante" accept="image/*,application/pdf">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferencias y Talleres</legend>
+            <label for="experiencia">Nivel de experiencia (1-10):</label>
+            <input type="range" id="experiencia" name="experiencia" min="1" max="10">
+            <span id="experiencia-valor">5</span>
+
+            <label for="color-acreditacion">Color de acreditación:</label>
+            <input type="color" id="color-acreditacion" name="color-acreditacion">
+
+            <label for="talleres">Talleres (selección múltiple):</label>
+            <select id="talleres" name="talleres" multiple size="4">
+                <option value="taller-ia">Taller de Inteligencia Artificial</option>
+                <option value="taller-desarrollo-web">Taller de Desarrollo Web Avanzado</option>
+                <option value="taller-ciberseguridad">Taller de Ciberseguridad</option>
+                <option value="taller-ux-ui">Taller de UX/UI</option>
+                <option value="taller-devops">Taller de DevOps</option>
+            </select>
+
+            <label for="pais">País de Origen:</label>
+            <select id="pais" name="pais">
+                <option value="es">España</option>
+                <option value="mx">México</option>
+                <option value="ar">Argentina</option>
+                <option value="co">Colombia</option>
+                <option value="otro">Otro</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Cuenta de Usuario</legend>
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" minlength="8" maxlength="20" required>
+
+            <label for="confirmar-password">Confirmar contraseña:</label>
+            <input type="password" id="confirmar-password" name="confirmar-password" required>
+
+            <label for="buscar">Buscar sesiones o ponentes:</label>
+            <input type="search" id="buscar" name="buscar">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preguntas y Comentarios</legend>
+            <label for="comentarios">Preguntas o Comentarios:</label>
+            <textarea id="comentarios" name="comentarios" maxlength="500"></textarea>
+
+            <label for="biografia">Breve biografía:</label>
+            <textarea id="biografia" name="biografia" placeholder="Cuéntanos un poco sobre ti..."></textarea>
+        </fieldset>
+
+        <input type="hidden" id="evento-id" name="evento-id" value="FutureDevConf-2025">
+
+        <input type="checkbox" id="terminos" name="terminos" required>
+        <label for="terminos">Acepto los términos y condiciones</label>
+
+        <div>
+            <button type="submit">Enviar Registro</button>
+            <button type="reset">Limpiar Formulario</button>
+            <button type="button" id="ayuda">Ayuda</button>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
