@@ -1,4 +1,4 @@
-import { analyzeText } from './analyzer';
+import { analyzeText } from './analyzer.js'; // Al importar este archivo lo hago con js ya que cuando se transpila ayuda a detectarlo
 
 document.addEventListener('DOMContentLoaded', () => {
     const textInput = document.getElementById('text-input') as HTMLTextAreaElement;
