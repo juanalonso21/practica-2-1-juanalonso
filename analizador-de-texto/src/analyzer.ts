@@ -28,7 +28,7 @@ export interface TextStatistics {
     uniqueWordCount: number;
 }
 
-const SPANISH_STOP_WORDS = ["de", "la", "que", "el", "en", "y", "a", "los", "del", "se", "las", "por", "un", "para", "con", "no", "una", "su", "al", "lo", "como", "más", "pero", "sus", "le", "ya", "o", "este", "ha", "me", "si", "sin", "sobre", "este", "entre", "cuando", "también", "era", "estaba"];
+const SPANISH_STOP_WORDS = ["de", "la", "que", "el", "en", "y", "a", "los", "del", "se", "las", "por", "un", "para", "con", "no", "una", "su", "al", "lo", "como", "más", "pero", "sus", "le", "ya", "o", "este", "ha", "me", "si", "sin", "sobre", "entre", "cuando", "también", "era", "estaba", "es"];
 
 /**
  * Analiza un texto y devuelve un objeto con estadísticas detalladas.

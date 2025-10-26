@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Analyzer Pro</title>
+    <link rel="stylesheet" href="text-analyzer.css">
+</head>
+<body>
+    <main>
+        <h1>Text Analyzer Pro</h1>
+        <textarea id="text-input" placeholder="Pega tu texto aquí..."></textarea>
+        <button id="analyze-btn">Analizar Texto</button>
+        <section id="results-container">
+            <div class="result-card">
+                <h2>Caracteres (con espacios)</h2>
+                <p id="char-count">0</p>
+            </div>
+            <div class="result-card">
+                <h2>Caracteres (sin espacios)</h2>
+                <p id="char-count-no-spaces">0</p>
+            </div>
+            <div class="result-card">
+                <h2>Palabras</h2>
+                <p id="word-count">0</p>
+            </div>
+            <div class="result-card">
+                <h2>Oraciones</h2>
+                <p id="sentence-count">0</p>
+            </div>
+            <div class="result-card">
+                <h2>Párrafos</h2>
+                <p id="paragraph-count">0</p>
+            </div>
+            <div class="result-card">
+                <h2>Longitud Media de Palabra</h2>
+                <p id="avg-word-length">0</p>
+            </div>
+            <div class="result-card">
+                <h2>Palabras por Oración</h2>
+                <p id="avg-sentence-length">0</p>
+            </div>
+            <div class="result-card">
+                <h2>Palabras Únicas</h2>
+                <p id="unique-word-count">0</p>
+            </div>
+            <div class="result-card full-width">
+                <h2>Palabras Clave Principales</h2>
+                <ol id="top-keywords"></ol>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="dist/text-analyzer.js"></script>
+</body>
+</html>

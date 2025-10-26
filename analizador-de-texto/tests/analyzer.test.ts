@@ -49,6 +49,20 @@ describe('Text Analyzer', () => {
             expect(stats.wordCount).toBe(3);
             expect(stats.sentenceCount).toBe(2);
         });
+
+        it('should handle a more complex text', () => {
+            const text = 'Esto es un texto de prueba.\n\nEste es el segundo parrafo. ¿Y el tercero?';
+            const stats = analyzeText(text);
+            expect(stats.characterCount).toBe(71);
+            expect(stats.characterCountNoSpaces).toBe(57);
+            expect(stats.wordCount).toBe(14);
+            expect(stats.sentenceCount).toBe(3);
+            expect(stats.paragraphCount).toBe(2);
+            expect(stats.averageWordLength).toBeCloseTo(3.86, 2);
+            expect(stats.averageSentenceLength).toBeCloseTo(4.67, 2);
+            expect(stats.uniqueWordCount).toBe(6);
+            expect(stats.topKeywords).toEqual(['esto', 'texto', 'prueba', 'segundo', 'parrafo']);
+        });
     });
 
     describe('getWordFrequency', () => {
